@@ -3,7 +3,7 @@
 <h3 align="center">Computer Science Student · Software Developer</h3>
 
 <p align="center">
-  I build academic projects and explore software development through hands-on learning.
+  I build projects and explore software development through hands-on learning.
 </p>
 
 <p align="center">
