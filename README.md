@@ -8,7 +8,6 @@
 
 <p align="center">
   <a href="mailto:kawanpedrosa@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-2EA043?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Vitor" /></a>
-  <a href="https://x.com/yorucrf"><img src="https://img.shields.io/badge/X-@yorucrf-000000?style=for-the-badge&logo=x&logoColor=white" alt="Vitor on X" /></a>
 </p>
 
 ---
@@ -52,12 +51,3 @@
     </td>
   </tr>
 </table>
-
-## 📫 Contact
-
-<p>
-  <a href="mailto:kawanpedrosa@gmail.com"><img src="https://img.shields.io/badge/Email-kawanpedrosa%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://x.com/yorucrf"><img src="https://img.shields.io/badge/X-@yorucrf-000000?style=flat-square&logo=x&logoColor=white" alt="X profile" /></a>
-</p>
-
-- Discord: `@yorucrf`
