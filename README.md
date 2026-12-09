@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Kawan Pedrosa</h1>
+<h1 align="center">Hi, I'm Vitor Costa</h1>
 
 <p align="center">
   Computer Science student building a strong foundation in software development.
