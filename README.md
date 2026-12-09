@@ -1,47 +1,63 @@
-<h1 align="center">Hi, I'm Vitor Costa</h1>
+<h1 align="center">Hi, I'm Vitor Costa 👋</h1>
+
+<h3 align="center">Computer Science Student · Software Developer</h3>
 
 <p align="center">
-  Computer Science student building a strong foundation in software development.
+  I build academic projects and explore software development through hands-on learning.
 </p>
 
 <p align="center">
-  <a href="mailto:kawanpedrosa@gmail.com">Email</a> ·
-  <a href="https://x.com/yorucrf">X</a>
+  <a href="mailto:kawanpedrosa@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-2EA043?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Vitor" /></a>
+  <a href="https://x.com/yorucrf"><img src="https://img.shields.io/badge/X-@yorucrf-000000?style=for-the-badge&logo=x&logoColor=white" alt="Vitor on X" /></a>
 </p>
 
 ---
 
-## About
+## 👨‍💻 About Me
 
-I use this space to share university projects, explore software development concepts, and document what I'm learning. I'm currently focused on Java and Python, while expanding my knowledge of backend development and systems programming.
+- 🎓 Computer Science student
+- 💻 Building projects and strengthening my software development skills
+- 🌱 Focused on Java and Python, while learning backend development and systems programming
+- 📍 Brazil
 
-## Technologies
+## 🛠️ Technologies & Tools
 
-### Languages
+<table>
+  <tr>
+    <td width="170"><b>Languages</b></td>
+    <td>
+      <img src="./assets/java.png" alt="Java" title="Java" width="42" />&nbsp;
+      <img src="./assets/python.png" alt="Python" title="Python" width="42" />
+    </td>
+  </tr>
+  <tr>
+    <td width="170"><b>Currently Learning</b></td>
+    <td>
+      <img src="./assets/spring.png" alt="Spring Boot" title="Spring Boot" width="42" />&nbsp;
+      <img src="./assets/rust.png" alt="Rust" title="Rust" width="42" />&nbsp;
+      <img src="./assets/c.png" alt="C" title="C" width="42" />
+    </td>
+  </tr>
+  <tr>
+    <td width="170"><b>Development Tools</b></td>
+    <td>
+      <img src="./assets/vscode.svg" alt="Visual Studio Code" title="Visual Studio Code" width="42" />&nbsp;
+      <img src="./assets/intellij.svg" alt="IntelliJ IDEA" title="IntelliJ IDEA" width="42" />
+    </td>
+  </tr>
+  <tr>
+    <td width="170"><b>Database</b></td>
+    <td>
+      <img src="./assets/mysql.svg" alt="MySQL" title="MySQL" width="42" />
+    </td>
+  </tr>
+</table>
+
+## 📫 Contact
 
 <p>
-  <img src="./assets/java.png" title="Java" alt="Java" width="48" />
-  <img src="./assets/python.png" title="Python" alt="Python" width="48" />
+  <a href="mailto:kawanpedrosa@gmail.com"><img src="https://img.shields.io/badge/Email-kawanpedrosa%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://x.com/yorucrf"><img src="https://img.shields.io/badge/X-@yorucrf-000000?style=flat-square&logo=x&logoColor=white" alt="X profile" /></a>
 </p>
 
-### Currently learning
-
-<p>
-  <img src="./assets/spring.png" title="Spring Boot" alt="Spring Boot" width="48" />
-  <img src="./assets/rust.png" title="Rust" alt="Rust" width="48" />
-  <img src="./assets/c.png" title="C" alt="C" width="48" />
-</p>
-
-### Tools
-
-<p>
-  <img src="./assets/vscode.svg" title="Visual Studio Code" alt="Visual Studio Code" width="48" />
-  <img src="./assets/intellij.svg" title="IntelliJ IDEA" alt="IntelliJ IDEA" width="48" />
-  <img src="./assets/mysql.svg" title="MySQL" alt="MySQL" width="48" />
-</p>
-
-## Contact
-
-- Email: [kawanpedrosa@gmail.com](mailto:kawanpedrosa@gmail.com)
-- X: [@yorucrf](https://x.com/yorucrf)
 - Discord: `@yorucrf`
