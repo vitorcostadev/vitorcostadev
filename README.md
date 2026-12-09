@@ -4,24 +4,32 @@
 
 <br>
 
-### Sobre · About `自己紹介`
+<h1 align="center">Hi, I'm Vitor 👋</h1>
 
-Este é meu espaço para guardar projetos da faculdade, estudos e experimentos que nascem de ideias aleatórias. Nem tudo precisa ter um propósito além da curiosidade.
+<h3 align="center">Student · Developer · Curious by nature</h3>
 
-This is my space for university projects, things I'm learning, and experiments born from random ideas. Not everything needs a purpose beyond curiosity.
+<p align="center">
+  I use this space to build university projects, explore what I'm learning, and experiment with ideas that catch my curiosity.
+</p>
 
 <br>
 
-### Tecnologias · Technologies `技術`
+### 👨‍💻 About me · Sobre mim
 
-<sub>NO MEU DIA A DIA / WHAT I WORK WITH</sub>
+- 🎓 Projetos e estudos da faculdade
+- 💡 Gosto de transformar curiosidade em pequenos experimentos
+- 📍 Brasil
+
+### 🛠️ Technologies · Tecnologias
+
+**No meu dia a dia / What I work with**
 
 <p>
   <img src="./assets/java.png" title="Java" alt="Java" width="58" />&nbsp;
   <img src="./assets/python.png" title="Python" alt="Python" width="58" />
 </p>
 
-<sub>ESTUDANDO / CURRENTLY LEARNING</sub>
+**Estudando / Currently learning**
 
 <p>
   <img src="./assets/spring.png" title="Spring Boot" alt="Spring Boot" width="58" />&nbsp;
@@ -29,7 +37,7 @@ This is my space for university projects, things I'm learning, and experiments b
   <img src="./assets/c.png" title="C" alt="C" width="58" />
 </p>
 
-<sub>FERRAMENTAS / TOOLS</sub>
+**Ferramentas / Tools**
 
 <p>
   <img src="./assets/vscode.svg" title="Visual Studio Code" alt="VS Code" width="58" />&nbsp;
@@ -39,7 +47,11 @@ This is my space for university projects, things I'm learning, and experiments b
 
 <br>
 
-### Um pensamento · A little thought `余韻`
+### 🌱 Currently exploring · Explorando
+
+University projects, new tools, and experiments born from random ideas.
+
+### ✨ A little thought · Um pensamento
 
 > *“Nem toda fuga é sobre ir embora.”*  
 > *“Not every escape is about leaving.”*
@@ -48,7 +60,7 @@ This is my space for university projects, things I'm learning, and experiments b
 
 <br>
 
-### Por aí · Find me `連絡先`
+### 📫 Find me · Por aí
 
 **Twitter / X** — [@yorucrf](https://x.com/yorucrf)  
 **Discord** — `@yorucrf`
